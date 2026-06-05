@@ -1,0 +1,11 @@
+build/
+build-v*/
+*.apk
+*.ap_
+*.dex
+*.class
+*.jar
+*.idsig
+*.keystore
+.DS_Store
+
